@@ -1,0 +1,569 @@
+
+.topnav{
+    background-color: #e53424;
+    color: white;
+    height: 0 auto;
+    
+}
+.topnav div{
+    font-size: 15px;
+}
+.topnav i{
+     
+    padding-left:5px ;
+    padding-right: 2px;
+}
+.navbar{
+    font-size: 15px;
+    height: 85px;
+    background-color:white;
+    
+}
+.navbar-nav>li {
+    float: left;
+    padding-left: 20px;
+}
+.navbar i{
+    font-size: 20px;
+    margin-top: 20px;
+    padding-right: 15px;
+}
+/* .navbar-expand-lg .navbar-nav .dropdown-menu {
+    position: absolute;
+    width: 450px;
+    font-size: 12px;
+} */
+#product-drop{
+    position: absolute;
+    width: 450px;
+    font-size: 12px;
+
+}
+.dropdown-menu{
+    width:200px;
+}
+.dropdown-menu img{
+    height: 75px;
+    width: 75px;
+}
+.dropdown-menu{
+    position:absolute;
+}
+.drop-buttons{
+    margin-left: 35px;
+    
+}
+.drop-buttons button{
+    background-color: #e53424;
+    color: white;
+    border-radius:15px;
+    border: none;
+    padding: 5px 10px 5px 10px;
+    margin-top: 5px;
+    margin-left: 10px;
+}
+#user li a{
+    font-size: 18px;
+    text-decoration: none;
+}
+#cart{
+    width: 230px;
+}
+#cart li {
+    font-size: 12px;
+    text-decoration: none;
+}
+.carousel-caption p{
+    color: black;
+    font-size: 18px;
+}
+.carousel-caption h1{
+    color: black;
+}
+.carousel-caption{
+    position: absolute;
+    top: 30%;
+    
+    /* transform: translate(-50%, -50%); */
+    text-align: center;
+    width: 50rem;
+    margin-left: 150px;
+}
+.main-buttons button{
+    background-color: #e53424;
+    color: white;
+    font-size: 15px;
+    border-radius:20px;
+    border: none;
+    padding: 10px 15px 10px 15px;
+    margin-top: 5px;
+    margin-left: 10px;
+
+}
+
+.carbutton  button{
+    background-color: red;
+    height: 50px;
+    width: 50px;
+    /* margin-top: 18%;
+    margin-left: 15px;
+    margin-right: 15px; */
+    margin: 18% 15px 0px 15px;
+    border-radius: 50%;
+}
+.product-title{
+    
+     margin-top: 40px;
+     align-items: center;
+     display: block;
+     justify-content: center;
+     text-align: center;
+     padding-left: 35px;
+     padding-right: 5px;
+    /*width: 72rem;
+    margin-left: 20rem; */
+}
+/* about us */
+.readmore{
+    border-radius: 20px;
+    background-color: #e53424;
+    color: white;
+    border: none;
+    padding:8px 10px 8px 10px;
+    font-size: 15px;
+}
+.market{
+    margin-top: 8rem;
+}
+.pro{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.pro button{
+    border-radius: 20px;
+    padding:5px 15px 5px 15px;
+    background-color: white;
+    color: black;
+    border: 2px solid;
+    margin-left: 25px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.pro button:hover{
+    
+    background-color:#e53424;
+    color: white;
+    cursor: pointer;
+}
+
+.pro .active{
+    border-radius: 20px;
+    background-color: #e53424;
+    color: white;
+    border: none;
+    padding:5px 15px 5px 15px;
+}
+
+.row{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width: 100%;
+}
+/* carousel */
+.media-carousel 
+{
+  margin-bottom: 0;
+  padding: 0 40px 30px 40px;
+  margin-top: 30px;
+}
+/* Previous button  */
+.media-carousel .carousel-control.left 
+{
+  left: 2px;
+  background-image: none;
+  background: none repeat scroll 0 0 #e53424;
+  border: 4px solid #FFFFFF;
+  border-radius: 50%;
+  height: 60px;
+  width : 60px;
+  margin-top: 100px
+}
+/* Next button  */
+.media-carousel .carousel-control.right 
+{
+  right: 2px !important;
+  background-image: none;
+  background: none repeat scroll 0 0 #e53424;
+  border: 4px solid #FFFFFF;
+  border-radius: 50%;
+  height: 60px;
+  width : 60px;
+  margin-top: 100px
+}
+/* Changes the position of the indicators */
+/* .media-carousel .carousel-indicators 
+{
+  right: 50%;
+  top: 15%;
+  bottom: 0px;
+  margin-right: -19px;
+} */
+/* Changes the colour of the indicators */
+/* .media-carousel .carousel-indicators li 
+{
+    background-color: #e53424;
+}
+.media-carousel .carousel-indicators .active 
+{
+    background-color: #e53424;
+} */
+/* .media-carousel img
+{
+  width: 250px;
+  height: 100px
+} */
+
+.topimg{
+    background-color: #e53424;
+    border-radius: 35px;
+    width: 23rem;
+    height: 25rem;
+    
+}
+.topimg a{
+    
+    border-radius: 25px;
+    background-color: #f5f1f1;
+    border: none;    
+}
+.topimg p{
+    font-size: 15px;
+    color:white;
+    font-weight: bold;
+    padding-left: 35px;
+    padding-bottom: 5px;
+}
+.carousel-control i{
+    padding-left: 10px;
+}
+/*End carousel */
+marquee{
+    background-image: url(images/testimonial-bg\ \(1\).jpg);
+    background-size: cover;
+    height: 15rem;
+}
+marquee img{
+    /* height: 100px;
+    width: 100px; */
+    /* 
+     */
+    width: 250px;
+    margin-right: 30px;
+    margin-top: 30px;
+    padding-left: 9rem;
+}
+ 
+#test h2 {
+	color:#e53424;
+	text-align: center;
+	text-transform: uppercase;
+	font-family: "Roboto", sans-serif;
+	font-weight: bold;
+	position: relative;
+	margin: 90px 0 20px;
+}
+/* #test h2::after {
+	content: "";
+	width: 100px;
+	position: absolute;
+	margin: 0 auto;
+	height: 3px;
+	background: #8fbc54;
+	left: 0;
+	right: 0;
+	bottom: -10px;
+} */
+#test{
+    background-image: url(images/newtestimonial-bg.jpg);
+    background-size: cover;
+    margin-top: 10rem;
+    
+}
+#test .col-center {
+	margin: 0 auto;
+	float: none !important;
+}
+#test .carousel {
+	padding: 0 70px;
+}
+#test .carousel .carousel-item {
+	color: black;
+	font-size: 14px;
+	text-align: center;
+	overflow: hidden;
+	min-height: 290px;
+}
+#test .carousel .carousel-item .img-box {
+	width: 135px;
+	height: 130px;
+	margin: 0 auto;
+	padding: 5px;
+	border: none;
+	border-radius: 50%;
+}
+#test .carousel .img-box img {
+	width: 100%;
+	height: 100%;
+	display: block;
+	border-radius: 50%;
+}
+#test .carousel .testimonial {
+	padding: 0px;
+}
+#test .carousel .overview {	
+	font-style: italic;
+}
+#test .overview h3 {
+	text-transform: uppercase;
+	color: black;
+}
+/* #test .carousel-control-prev,#test .carousel-control-next {
+	width: 40px;
+	height: 40px;
+	margin-top: -20px;
+	top: 50%;
+	background: none;
+}
+#test .carousel-control-prev i,#test .carousel-control-next i {
+	font-size: 68px;
+	line-height: 42px;
+	position: absolute;
+	display: inline-block;
+	color: rgba(0, 0, 0, 0.8);
+	text-shadow: 0 3px 3px #e6e6e6, 0 0 0 #000;
+} */
+#test .carousel-indicators {
+	bottom: -10px;
+    padding-left: 75px;
+    
+   
+}
+#test .carousel-indicators li, #test .carousel-indicators li.active {
+	width: 12px;
+	height: 12px;
+	margin: 10px 3px;
+	border-radius: 50%;
+	border: none;
+}
+#test .carousel-indicators li {	
+	background: black;
+	border-color: transparent;
+	box-shadow: inset 0 2px 1px rgba(0,0,0,0.2);
+}
+#test .carousel-indicators li.active {	
+	background: black;		
+	box-shadow: inset 0 2px 1px rgba(0,0,0,0.2);
+} 
+ 
+/*footer*/
+.footer{
+    background-color: #e53424;
+    color: white;
+}
+.footer{
+    list-style-type: none;
+    
+}
+.brand-info li , .information li{
+    font-size: 15px;
+    padding-bottom: 15px;
+
+}
+.footer span{
+    font-size: 15px;
+}
+.footer .col-sm-3{
+    padding-top: 30px;
+}
+.footer p{
+    font-size: 15px;
+    text-align: center;
+    margin: 15px 0px 25px 0px;
+    
+}
+.footer .contact-info i{
+    height: 25px;
+    width: 25px;
+}
+.small-view{
+    display: none;
+}
+.small-footer{
+    display: none;
+}
+
+@media (max-width: 991.98px) { 
+    .for-desktop{
+        display: none!important;
+    }
+    .small-view{
+        display: flex;
+        height: 70px;
+        background-color: white;
+    }
+    .second-nav-part-2{
+        margin-left: 12rem;padding-right: 5px;
+
+    }
+    .small-view button{
+        
+        margin-top: 10px;
+        height: 40px;
+        width: 40px;
+        background-color: #e53424;
+        border: none;
+        border-radius: 5px;
+        
+    }
+    #user li a{
+        font-size: 15px;
+        text-decoration: none;
+    }
+    #cart{
+        width: 220px;
+    }
+    #cart li {
+        font-size: 13px;
+        text-decoration: none;
+    }
+    #product-drop{
+        position: absolute;
+        width: 400px;
+        font-size: 12px;
+    
+    }
+    .dropdown-menu{
+        width:200px;
+    }
+    .dropdown-menu img{
+        height: 55px;
+        width: 55px;
+    }
+    /* .dropdown-menu{
+        position:absolute;
+    } */
+    .drop-buttons{
+        margin-left: 5px;
+        
+    }
+    .drop-buttons button{
+        background-color: #e53424;
+        color: white;
+        border-radius:5px;
+        width: 65px;
+        border: none;
+        padding: 5px 20px 5px 10px;
+        margin-top: 5px;
+        margin-left: 10px;
+        text-decoration: none;
+    }
+    #nav2nd{
+        font-size: 15px;
+        list-style-type:none;
+    }
+    
+    .for-footer{
+        display: none;
+    }
+    .small-footer{
+        display: block;
+        height: auto;
+        background-color:#e53424!important;
+        color: white;
+        
+    
+    }
+    .small-footer .find-us{
+       margin-left: 50px;
+       margin-top: 30px;
+       
+    }
+    
+    /* .accordion-body li{
+        list-style-type: none;
+        font-size: 12px;
+    }
+    #accordionExample{
+        background-color: #e53424;
+        margin-top: 10px;
+
+    }
+    .accordion-item .accordion-button{
+        background-color: #e53424;
+        color: white;
+        font-size: 12px;
+    }
+    .accordion-body {
+       background-color: #e53424;
+       color: white;
+    } */
+    .panel-body img{
+        width: 50px;
+        height: 50px;
+        
+    }
+    #collapse1 , #collapse2 li{
+        font-size: 13px;
+    }
+    .nav-item{
+        list-style-type: none;
+
+    }
+    #accordion {
+        border:none!important;
+        overflow: hidden;
+        
+      
+    }
+    .panel-heading {
+        background-color: white!important;
+       
+    }
+    .panel-heading  a{
+        font-size: 15px!important;
+        text-decoration: none;
+    }
+    /* .panel-heading  a :hover{
+        font-size: 15px!important;
+        text-decoration: none;
+        color: black!important;
+    } */
+
+    /* .panel-default>.panel-heading {
+        color: #333;
+        background-color:white;
+        border-color: #ddd;
+    } */
+    .panel-default{
+        border-color:white!important;
+
+    }
+    .panel-group {
+        margin-bottom: 0px !important;
+    }
+    #accordionExample{
+        background-color: #e53424;
+        margin-top: 10px;
+
+    }
+    .accordion-button ,.accordion-collapse{
+        background-color: #e53424!important;
+        color: white!important;
+        font-size: 13px!important;
+    }
+
+    
+}

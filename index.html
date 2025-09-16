@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script> 
+
+    <!--testimonial indicator-->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  </head>
+  <body>
+    <div class="topnav ">
+        <div class="container">
+            <div class="col-sm-2"><i class="fa fa-phone"></i>+977-15548820</div>
+            <div class="col-sm-2"><i class="fa fa-fax"></i>+977-1-5574549</div>
+            <div class="col-sm-2"><i class="fa fa-location-dot"></i>Lalitpur-17, Kathmandu, Nepal</div>
+            <div class="col-sm-3"><i class="fa fa-envelope"></i>adguricookies.nepal@gmail.com</div>
+            <div class="col-sm-3" style="padding-left: 90px;">Follow us:
+              <i class="fa-brands fa-square-facebook" style="color:white;"></i>
+              <i class="fa-brands fa-square-instagram" style="color:white;"></i>
+              <i class="fa-brands fa-square-twitter" style="color:white;"></i>
+              <i class="fa-brands fa-square-pinterest" style="color:white;"></i>
+            </div>
+
+        </div>
+    </div>
+    <!--main navbar-->
+    <nav class="navbar navbar-expand-lg sticky-top for-desktop ">
+        <div class="container">
+          <a class="navbar-brand" href="#">
+            <img src="images/GOOD LIFE FOOD.png" alt="logo"  width="130" height="72" style="margin-top: 0%;">
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent" style="background-color: white;">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 mx-auto ">
+              <li class="nav-item ">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" 
+                aria-expanded="false">
+                  About Us
+                </a>
+                <ul class="dropdown-menu" style="font-size: 15px;">
+                  <li><a class="dropdown-item" href="#">Company Profile</a></li>
+                  <li><a class="dropdown-item" href="#">Message From CEO</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Product
+                </a>
+                <ul class="dropdown-menu large-drop" id="product-drop">
+                    <div class="dropdown-item">
+                        <div class="col-sm-6">
+                            <h3>Golden Aaja</h3>
+                            <p>Click to view more</p>
+                            
+                                <li><a class="dropdown-item" href="#"> <img src="images/butter-pride-medium.png" alt="">Butter Pride</a></li>
+                                <li><a class="dropdown-item" href="#"> <img src="images/coconut-medium.png" alt=""> Coconut Crunch</a></li>
+                                <li><a class="dropdown-item" href="#"> <img src="images/diet-digestive.png" alt=""> Diet Digestive</a></li>
+                            
+                            
+                        </div>
+                        <div class="col-sm-6">
+                            <h3>Adguri Cookies</h3>
+                            <p>Click to view more</p>
+                            
+                                <li><a class="dropdown-item" href="#"> <img src="images/digestive.png" alt="">Adguri Digestive</a></li>
+                                <li><a class="dropdown-item" href="#"> <img src="images/coconut.png" alt=""> Coconut Biscuit</a></li>
+                                <li><a class="dropdown-item" href="#"> <img src="images/digestive-large.png" alt="">Digestive Box</a></li>
+                            
+                        </div>
+                    </div>
+                  <!-- <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Something else here</a></li> -->
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Market</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Contact</a>
+              </li>
+            </ul>
+            
+          </div>
+            <!--user icon-->
+          <ul class="nav navbar-nav navbar-right" style="display: flex;background-color:transparent">
+            <i class="fa-solid fa-star" style="color:#e53424"></i>
+
+            <div class="dropdown" style="display: inline;">
+                <button  type="button" data-toggle="dropdown" style="border: none;background-color:transparent;">
+                <i class="fa-solid fa-user"style="color:#e53424"></i></button>
+                <ul class="dropdown-menu" id="user" >
+                  <li ><a href="#" >Register</a></li>
+                  <li><a href="#">Login</a></li>
+                </ul>
+            </div>
+            
+            <!--cart icon-->
+             <div class="dropdown" >
+                <button  type="button" data-toggle="dropdown" style="border: none;background-color:transparent;">
+                  
+                    <i class="fa-solid fa-cart-shopping"style="color:#e53424"></i></button>
+                <ul class="dropdown-menu" id="cart" >
+                  <li ><a href="#" ><img src="images/digestive.png" alt="">Adguri Digestive</a></li>
+                  <hr>
+                  <li><a href="#"> <img src="images/butter-pride-medium.png" alt="">Butter Pride</a></li>
+                  <hr>
+                  <div class="total">
+                    <div class="col-sm-6">
+                        <li>Sub-total</li>
+                        <li>Delivery charge</li>
+                        <li>Total</li>
+                    </div>
+                    <div class="col-sm-6">
+                        <li>Rs.45</li>
+                        <li>Rs.65</li>
+                        <li>Rs.110</li>
+                    </div>
+                    <div class="drop-buttons">
+                        <button type="button">View Cart</button>
+                        <button type="button">Checkout</button>
+
+                    </div>
+                    
+                  </div>
+                </ul>
+            </div>
+            
+            
+            
+            
+        </ul>
+        </div>
+      </nav>
+      <!--second navbar-->
+      <div class="small-view sticky-top" >
+        <div class="second-nav-content">
+          <img src="images/GOOD LIFE FOOD.png" alt="logo"  width="110" height="60">
+        </div>
+        <div class="second-nav-part-2" style="display: flex;">
+
+        <button class="btn" type="button" data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasScrolling" aria-controls="offcanvasScrolling">
+          
+          <img src="images/menu.png" alt="" style="height: 20px; width: 20px;">
+        </button>
+        
+
+        <div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" 
+        id="offcanvasScrolling" aria-labelledby="offcanvasScrolling" style="width: 260px;overflow: scroll;">
+        <div class="offcanvas-header" >
+          <!-- <h5 class="offcanvas-title" id="offcanvasWithBothOptionsLabel">Backdrop with scrolling</h5> -->
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+        
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 mx-auto ">
+          <li class="nav-item ">
+            <a class="nav-link active" aria-current="page" href="#" id="nav2nd">Home</a>
+          </li>
+          <!---->
+          <div class="panel-group" id="accordion">
+            <div class="panel panel-default">
+              <div class="panel-heading" >
+                <h4 class="panel-title">
+                  <a data-toggle="collapse" data-parent="#accordion" href="#collapse1">About us</a>
+                </h4>
+              </div>
+              <div id="collapse1" class="panel-collapse collapse in">
+                
+                  <li><a class="dropdown-item" href="#">Company Profile</a></li>
+                  <li><a class="dropdown-item" href="#">Message From CEO</a></li>
+                
+              </div>
+            </div>
+            <div class="panel panel-default">
+              <div class="panel-heading">
+                <h4 class="panel-title">
+                  <a data-toggle="collapse" data-parent="#accordion" href="#collapse2">Product</a>
+                </h4>
+              </div>
+              <div id="collapse2" class="panel-collapse collapse">
+                <div class="panel-body" >
+                  <div class="col-sm-4">
+                    <h3>Golden Aaja</h3>
+                    <p>Click to view more</p>
+                    
+                        <li><a class="dropdown-item" href="#"> <img src="images/butter-pride-medium.png" alt="">Butter Pride</a></li>
+                        <li><a class="dropdown-item" href="#"> <img src="images/coconut-medium.png" alt=""> Coconut Crunch</a></li>
+                        <li><a class="dropdown-item" href="#"> <img src="images/diet-digestive.png" alt=""> Diet Digestive</a></li>
+                    
+                    
+                </div>
+                <div class="col-sm-4">
+                    <h3>Adguri Cookies</h3>
+                    <p>Click to view more</p>
+                    
+                        <li><a class="dropdown-item" href="#"> <img src="images/digestive.png" alt="">Adguri Digestive</a></li>
+                        <li><a class="dropdown-item" href="#"> <img src="images/coconut.png" alt=""> Coconut Biscuit</a></li>
+                        <li><a class="dropdown-item" href="#"> <img src="images/digestive-large.png" alt="">Digestive Box</a></li>
+                    
+                </div>
+                </div>
+              </div>
+            </div>
+            
+            </div>
+            <li class="nav-item" >
+              <a class="nav-link" href="#" id="nav2nd">Market</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#" id="nav2nd">Contact</a>
+            </li>
+            
+          </div> 
+          
+        
+          <!---->
+          <!-- <li class="nav-item dropdown" >
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" 
+              aria-expanded="false"id="nav2nd" >
+              About Us
+            </a>
+            <ul class="dropdown-menu" style="font-size: 15px;">
+              <li><a class="dropdown-item" href="#">Company Profile</a></li>
+              <li><a class="dropdown-item" href="#">Message From CEO</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" id="nav2nd">
+              Product
+            </a>
+            <ul class="dropdown-menu large-drop" id="product-drop">
+                <div class="dropdown-item">
+                    <div class="col-sm-4">
+                        <h3>Golden Aaja</h3>
+                        <p>Click to view more</p>
+                        
+                            <li><a class="dropdown-item" href="#"> <img src="images/butter-pride-medium.png" alt="">Butter Pride</a></li>
+                            <li><a class="dropdown-item" href="#"> <img src="images/coconut-medium.png" alt=""> Coconut Crunch</a></li>
+                            <li><a class="dropdown-item" href="#"> <img src="images/diet-digestive.png" alt=""> Diet Digestive</a></li>
+                        
+                        
+                    </div>
+                    <div class="col-sm-4">
+                        <h3>Adguri Cookies</h3>
+                        <p>Click to view more</p>
+                        
+                            <li><a class="dropdown-item" href="#"> <img src="images/digestive.png" alt="">Adguri Digestive</a></li>
+                            <li><a class="dropdown-item" href="#"> <img src="images/coconut.png" alt=""> Coconut Biscuit</a></li>
+                            <li><a class="dropdown-item" href="#"> <img src="images/digestive-large.png" alt="">Digestive Box</a></li>
+                        
+                    </div>
+                </div>
+            </ul>
+          </li> -->
+          
+        </ul>
+        </div>
+        </div>
+
+          <button><img src="images/star.png" alt="" style="height: 20px; width: 20px;background-color: #e53424;"></button>
+          <!--user icon-->
+          <div class="dropdown" style="display: inline; padding-right: 5px;padding-left: 5px;">
+            <button  type="button" data-toggle="dropdown" style="border: none;">
+              <img src="images/user.png" alt="" style="height: 20px; width: 20px;">
+            </button>
+            <ul class="dropdown-menu" id="user" >
+              <li ><a href="#" >Register</a></li>
+              <li><a href="#">Login</a></li>
+            </ul>
+        </div>
+          <!--cart icon-->
+          <div class="dropdown" >
+            <button  type="button" data-toggle="dropdown" style="border: none;padding-right: 5px;">
+              
+              <img src="images/shopping-cart.png" alt=""style="height: 20px; width: 20px;">
+            </button>
+            <ul class="dropdown-menu" id="cart" >
+              <li ><a href="#" ><img src="images/digestive.png" alt="">Adguri Digestive</a></li>
+              <hr>
+              <li><a href="#"> <img src="images/butter-pride-medium.png" alt="">Butter Pride</a></li>
+              <hr>
+              <div class="total">
+                <div class="col-sm-6">
+                    <li>Sub-total</li>
+                    <li>Delivery charge</li>
+                    <li>Total</li>
+                </div>
+                <div class="col-sm-6">
+                    <li>Rs.45</li>
+                    <li>Rs.65</li>
+                    <li>Rs.110</li>
+                </div>
+                <div class="drop-buttons">
+                    <button type="button">View Cart</button>
+                    <button type="button">Checkout</button>
+
+                </div>
+                
+              </div>
+            </ul>
+        </div>
+
+      </div>
+        
+        
+
+      
+      
+      <!--main-->
+      <div class="main" >
+        <div id="carouselExampleAutoplaying" class="carousel slide carousel-fade" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="images/mainbanner1.jpg" class="d-block w-100" alt="...">
+              <div class="carousel-caption d-none d-md-block">
+                <h1>Welcome to GoodlifeFood Product</h1>
+                <p>We are innovative, constantly searching for new ideas that drive growth and spinning them across our business.
+                </p>
+                <div class="main-buttons">
+                  <button type="button">See Products</button>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="images/mainbanner2.jpg" class="d-block w-100" alt="...">
+              <div class="carousel-caption d-none d-md-block">
+                <h1>Top cookies selling brand in Nepal</h1>
+                <p>We are proud of what we do - we act sensitivly with the highest standards 
+                  of integrity and quality. We enjoy and benefit from diversity.
+                </p>
+                <div class="main-buttons">
+                  <button type="button">See Products</button>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="images/mainbanner3.jpg" class="d-block w-100" alt="...">
+              <div class="carousel-caption d-none d-md-block">
+                <h1>New products day by day</h1>
+                <p>We would like to express gratitude to our consumers for loving our product
+                   and providing us courage to come-up with new products day by day.</p>
+                <div class="main-buttons">
+                  <button type="button">See Products</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carbutton">
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev" >
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+             <span class="visually-hidden">Previous</span> 
+             
+           </button>
+           <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+             <span class="carousel-control-next-icon" aria-hidden="true"></span>
+             <span class="visually-hidden">Next</span>
+           </button>
+
+          </div>
+          
+
+        </div>
+      </div>
+      <!--products-->
+      <div class="products">
+        <div class="container">
+          <div class="product-title ">
+            <h1  style="font-size: 30px;color: #e53424;">Good Life Food Product</h1>
+            <p style="font-size: 18px;">We believe that the value of life must not be forsaken in the path of growth.<br>
+                 We value our customers and employees and make sure that they get best returns from our progress.</p>
+          </div>
+        </div>
+      </div>
+      <!--about us-->
+    <div class="container">
+      <div class="about" style="margin-top: 40px;">
+          <div class="col-sm-6">
+              <img src="images/about-goodlife.png" alt="about" class="img-responsive img-fluid">
+          </div>
+          <div class="col-sm-6">
+              <h1 style="color: #e53424; font-size: 30px;">About Us</h1>
+              <h1>Great Taste Naturally</h1>
+              <p style=" font-size: 15px;">Good Life Food Product was established on 1st September 2006 with crystal clear motive to produce quality 
+              products of the Cookies in the market of Nepal. Since from the date of establishment, Good Life Food Product
+               had created its Brand with the name of "GOLDEN COOKIES" in the market.
+               Till the date the products of Golden Cookies are in supply on 68 major Districts of Nepal, 
+               with the target implementing for whole Nepal, which will cover within a year period. 
+               Right at the moment we do have 42 varieties of Cookies in the brand name of Golden Cookies in the market.
+              <br><br>
+              The unique combination of butter with cashew nuts gives it an extraordinary taste. 
+              The smooth texture of butter and the crunchiness of cashews make every bite crave for another one. 
+              Golden Cookies takes an edge over other biscuit companies Nepal has by its unique combination of ingredients 
+              and its genuine line of cookies. Golden Cookies is an evident example. ...</p>
+              <button class="readmore">Read more</button>
+
+
+          </div>
+          
+              
+      </div>
+      
+    </div>
+    <!--market-->
+    <div class="container">
+      <div class="market">
+          <div class="col-sm-6">
+              <h1 style="color: #e53424;font-size: 30px;">Market</h1>
+              <h1>Delivering the best service since 2006</h1>
+              <p style=" font-size: 15px;">We believe in delivering the best quality biscuits to our customers. Our quality control is prevalent
+                   in all stages of production, from the work floor to reaching the hands of customers. We believe 
+                   that the value of life must not be forsaken in the path of growth.
+                   We value our customers and employees, and make sure that they get best returns from our progress.
+              <br><br>
+              We wish to create a reputation not only in the domestic cookies industry in Nepal but also amongst 
+              cookies makers around the world. Our target is to reach a high level of customer satisfaction by
+               providing healthy products and timely service. We wish to improve our products continuously by
+                keeping up with the upcoming quality standards and working on the customers' feedback. 
+              We wish to create an environment where employees are given opportunities to grow as the company 
+              progresses to higher levels of quality and customer satisfaction.
+              </p>
+              
+          </div>
+          
+           
+          <div class="col-sm-6">
+              <img src="images/market.png" alt="market" class="img-responsive img-fluid">
+          </div>
+      </div>
+      
+  </div>
+  <!--Top Products-->
+  <div class="container">
+    <div class="topproducts" style="margin-top: 15px;">
+      <h1 class="text-center" style="color: #e53424; font-weight: bolder;margin-bottom: 15px;">Top Product</h1>
+            <div class="pro">
+                <button class="active">Featured</button>
+                <button >Golden Cookies</button>
+                <button >Adguri</button>
+
+            </div>
+    </div>
+    <!--image carousel-->
+    <div class='row'>
+      <div class='col-md-12'>
+        <div class="carousel slide media-carousel" id="media">
+          <div class="carousel-inner">
+            
+            <div class="item  active">
+              <div class="row">
+                <div class="col-md-3 ">
+                  <div class="topimg">
+                      <a class="thumbnail" href="#"><img alt="" src="images/butter-pride-medium.png"></a>
+                      <p>Butter pride medium</p>
+
+                  </div>
+                  
+                </div>          
+                <div class="col-md-3 ">
+                  <div class="topimg">
+                      <a class="thumbnail" href="#"><img alt="" src="images/coconut-medium.png"></a>
+                      <p>Butter pride medium</p>
+                  </div>
+                  
+                </div>
+                <div class="col-md-3 ">
+                  <div class="topimg">
+                      <a class="thumbnail" href="#"><img alt="" src="images/diet-digestive.png"></a>
+                      <p>Butter pride medium</p>
+                  </div>
+                  
+                </div>
+                <div class="col-md-3 ">
+                  <div class="topimg">
+                      <a class="thumbnail" href="#"><img alt="" src="images/coconut-medium.png"></a>
+                      <p>Butter pride medium</p>
+                  </div>
+                  
+                </div>       
+              </div>
+            </div>
+            <div class="item">
+              <div class="row">
+                  <div class="col-md-3 ">
+                      <div class="topimg">
+                          <a class="thumbnail" href="#"><img alt="" src="images/coconut.png"></a>
+                          <p>Butter pride medium</p>
+                      </div>
+                      
+                  </div>            
+                  <div class="col-md-3 ">
+                      <div class="topimg">
+                          <a class="thumbnail" href="#"><img alt="" src="images/digestive-large.png"></a>
+                          <p>Butter pride medium</p>
+                      </div>
+                      
+                    </div>  
+                    <div class="col-md-3 ">
+                      <div class="topimg">
+                          <a class="thumbnail" href="#"><img alt="" src="images/coconut-medium.png"></a>
+                          <p>Butter pride medium</p>
+                      </div>
+                      
+                    </div>  
+                    <div class="col-md-3 ">
+                      <div class="topimg">
+                          <a class="thumbnail" href="#"><img alt="" src="images/digestive.png"></a>
+                          <p>Butter pride medium</p>
+                      </div>
+                      
+                    </div>          
+              </div>
+            </div>
+            <a data-slide="prev" href="#media" class="left carousel-control"><span><i class="fa-solid fa-angle-left"></i></span></a>
+            <a data-slide="next" href="#media" class="right carousel-control"><span><i class="fa-solid fa-angle-right"></i></span></a>
+          </div>                          
+        </div>
+      </div>
+    </div>
+    
+  </div>
+  <!--BRANDS-->
+  <div class="container">
+    <div class="brands">
+      <h1 class="text-center" style="color: #e53424; font-weight: bolder;margin-top: 10rem;">Our Brands In The Market</h1>
+    </div>
+    <div class="display">
+      <marquee><p style="font-family: Impact; ">
+        <img src="images/adguri logo.png" alt="">
+        <img src="images/butter-pridelogo.png" alt="">
+        <img src="images/coconut-krunch-logo.png" alt="">
+        <img src="images/digestive (1)-logo.png" alt="">
+        <img src="images/golden-aaja-logo.png" alt="">
+
+        <img src="images/adguri logo.png" alt="">
+        <img src="images/butter-pridelogo.png" alt="">
+        <img src="images/coconut-krunch-logo.png" alt="">
+        <img src="images/digestive (1)-logo.png" alt="">
+        <img src="images/golden-aaja-logo.png" alt="">
+
+        <img src="images/adguri logo.png" alt="">
+        <img src="images/butter-pridelogo.png" alt="">
+        <img src="images/coconut-krunch-logo.png" alt="">
+        <img src="images/digestive (1)-logo.png" alt="">
+        <img src="images/golden-aaja-logo.png" alt="">
+
+        </p></marquee>
+    </div>
+  </div>
+
+  <!--Testimonials-->
+    <div class="container-fluid" id="test">
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <h2>Testimonials</h2>
+          <div id="myCarousel" class="carousel slide carousel-fade" data-ride="carousel">
+	        <!-- Carousel indicators -->
+	        <ol class="carousel-indicators">
+		        <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+		        <li data-target="#myCarousel" data-slide-to="1"></li>
+		        <li data-target="#myCarousel" data-slide-to="2"></li>
+	        </ol>   
+	<!-- Wrapper for carousel items -->
+	        <div class="carousel-inner">		
+		      <div class="carousel-item active">
+			    <div class="img-box"><img src="images/3.jpg" alt=""></div>
+          <p class="overview"><h3>Michael Holz</h3></p>
+          <p>Customer</p>
+			      <p class="testimonial">
+              Absolutely loved the Golden cookies! The perfect blend of sweetness and crunch.
+               They're so addictive; I couldn't stop munching on them. Highly recommended!
+            </p>
+			      
+		</div>
+		<div class="carousel-item">
+			<div class="img-box"><img src="images/1.jpg" alt=""></div>
+      <p class="overview"><h3>Paula Wilson</h3></p>
+      <p>Customer</p>
+			<p class="testimonial">
+        Golden cookies are a hit in my household! My kids and I can't get enough of them. 
+        They're great for snacking and even better with a glass of milk. Yummy and satisfying!
+      </p>
+			
+			
+		</div>
+		<div class="carousel-item">
+			<div class="img-box"><img src="images/2.jpg" alt=""></div>
+      <p class="overview"><b>Antonio Moreno</b></p>
+      <p>Customer</p>
+			<p class="testimonial">
+        Adguri cookies are a delightful treat! The flavors are unique and memorable.
+         I tried the assorted pack, and each cookie was a burst of deliciousness. 
+         Can't wait to try more from Adguri!
+      </p>
+			
+			
+		</div>		
+	</div>
+	<!-- Carousel controls -->
+	<!-- <a class="carousel-control-prev" href="#myCarousel" data-slide="prev">
+		<i class="fa fa-angle-left"></i>
+	</a>
+	<a class="carousel-control-next" href="#myCarousel" data-slide="next">
+		<i class="fa fa-angle-right"></i>
+	</a> -->
+</div>
+        </div>
+      </div>
+    </div>
+    <!--Footer-->
+  <div class="footer for-footer">
+    <div class="container">
+      <div class="column">
+        <div class="col-sm-3">
+          <div class="contact-info">
+            <h2>Contact</h2>
+            <li>
+                <i class="fa fa-phone"></i>
+                <span >+977-15548820</span>
+            </li>
+            <li>
+                <i class="fa fa-fax"></i>
+                <span >+977-1-5574549</span>
+            </li>
+            <li>
+                <i class="fa fa-location-dot"></i>
+                <span>Lalitpur-17, Kathmandu, Nepal</span>
+            </li>
+            <li>
+                <i class="fa fa-envelope"></i>
+                <span>adguricookies.nepal@gmail.com</span>
+            </li>
+          </div>
+        </div>
+
+        <div class="col-sm-3">
+          <div class="brand-info">
+            <h2>Our Brands</h2>
+            
+              <li>Golden Aaja</li>
+              <li>Adguri</li>
+              <li>Digestive</li>
+              <li>Butter Pride</li>
+              <li>Coconut Krunch</li>
+            
+          </div>
+        </div>
+
+        <div class="col-sm-3">
+          <div class="information">
+            <h2>Information</h2>
+            
+              <li>Home</li>
+              <li>About us</li>
+              <li>Products</li>
+              <li>Market</li>
+              <li>Contact</li>
+            
+          </div>
+        </div>
+
+        <div class="col-sm-3">
+          <div class="footer-leftinfo">
+            <img src="images/light-logo.png" alt="" style="height: 7rem; width: 11rem;">
+            <h2>GOOD LIFE FOOD PRODUCT</h2>
+            <br>
+            <div class="find-us">
+              <h2>Find Us On</h2>
+              <i class="fa-brands fa-square-facebook" style="color:white;"></i>
+              <i class="fa-brands fa-square-instagram" style="color:white;"></i>
+              <i class="fa-brands fa-square-twitter" style="color:white;"></i>
+              <i class="fa-brands fa-square-pinterest" style="color:white;"></i>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+      
+      
+         
+    </div>
+    <hr class="container" style="border: 1px solid white; opacity: 10;">
+    <p>© 2023 Good Life Food Product - All Rights Reserved. Designed and developed by <span id="fot" style="color: yellow;">Verve Innovation</span> </p>
+    
+  </div>
+  <!--small footer-->
+  <div class="small-footer" >
+    <div class="accordion" id="accordionExample">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+            Contact
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse " data-bs-parent="#accordionExample" >
+          <div class="accordion-body">
+            <li>
+              <i class="fa fa-phone"></i>
+              <span >+977-15548820</span>
+          </li>
+          <li>
+              <i class="fa fa-fax"></i>
+              <span >+977-1-5574549</span>
+          </li>
+          <li>
+              <i class="fa fa-location-dot"></i>
+              <span>Lalitpur-17, Kathmandu, Nepal</span>
+          </li>
+          <li>
+              <i class="fa fa-envelope"></i>
+              <span>adguricookies.nepal@gmail.com</span>
+          </li>
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+            Our Brands
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+          <div class="accordion-body">
+            <li>Golden Aaja</li>
+              <li>Adguri</li>
+              <li>Digestive</li>
+              <li>Butter Pride</li>
+              <li>Coconut Krunch</li>
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+            Information
+          </button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+          <div class="accordion-body">
+            <li>Home</li>
+              <li>About us</li>
+              <li>Products</li>
+              <li>Market</li>
+              <li>Contact</li>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="last-info" style="display: flex;" >
+      <div class="last-info-img">
+        <img src="images/light-logo.png" alt="" style="height: 6rem; width: 9rem; margin-top: 5px;">
+            <h2 style="font-size: 15px;">GOOD LIFE FOOD PRODUCT</h2>
+
+      </div>
+      
+      <div class="find-us">
+              <h2>Find Us On</h2>
+              <i class="fa-brands fa-square-facebook" style="color:white;"></i>
+              <i class="fa-brands fa-square-instagram" style="color:white;"></i>
+              <i class="fa-brands fa-square-twitter" style="color:white;"></i>
+              <i class="fa-brands fa-square-pinterest" style="color:white;"></i>
+      </div>
+
+    </div>
+    <hr class="container" style="border: 1px solid white; opacity: 10;">
+    <p style="text-align: center;">© 2023 Good Life Food Product - All Rights Reserved.<br> Designed and developed by 
+      <span id="fot" style="color: yellow;">Verve Innovation</span> 
+    </p>
+
+  </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    
+
+    
+  </body>
+</html>
